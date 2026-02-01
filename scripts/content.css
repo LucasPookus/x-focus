@@ -1,0 +1,65 @@
+/*
+ * X-Focus: Distraction-free CSS for X.com
+ * All rules scoped to body.x-focus-enabled to allow toggle
+ */
+
+/* === SIDEBAR === */
+/* Hide the entire right sidebar column */
+body.x-focus-enabled [data-testid="sidebarColumn"] {
+  display: none !important;
+}
+
+/* Hide trending sidebar specifically */
+body.x-focus-enabled [data-testid="news_sidebar"] {
+  display: none !important;
+}
+
+/* Hide "Trending now" timeline */
+body.x-focus-enabled [aria-label="Timeline: Trending now"] {
+  display: none !important;
+}
+
+/* Hide "Who to follow" section */
+body.x-focus-enabled [aria-label="Who to follow"] {
+  display: none !important;
+}
+
+/* === LEFT NAVIGATION === */
+/* Hide the left navigation sidebar (logo, nav links, post button, account) */
+body.x-focus-enabled header[role="banner"] {
+  display: none !important;
+}
+
+/* === NAVIGATION === */
+/* Hide Explore link */
+body.x-focus-enabled [data-testid="AppTabBar_Explore_Link"] {
+  display: none !important;
+}
+
+/* Hide Grok (uses aria-label) */
+body.x-focus-enabled [aria-label="Grok"] {
+  display: none !important;
+}
+
+/* Hide Premium (uses aria-label) */
+body.x-focus-enabled [aria-label="Premium"] {
+  display: none !important;
+}
+
+/* Hide Grok drawer at bottom */
+body.x-focus-enabled [data-testid="GrokDrawer"] {
+  display: none !important;
+}
+
+/* === TABS === */
+/* Hide "For You" tab (first direct child of tablist contains "For you") */
+body.x-focus-enabled [role="tablist"] > :first-child {
+  display: none !important;
+}
+
+/* === LAYOUT === */
+/* Center the primary column when sidebar is hidden */
+body.x-focus-enabled [data-testid="primaryColumn"] {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
